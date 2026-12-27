@@ -1,5 +1,9 @@
 # FocalCam by kiwilabs
 
+[![APK downloads across all test builds](downloads.svg)](https://github.com/focalcam/Focal-Testers/releases)
+
+Both Android variants, all test builds. Updated hourly. Repeat downloads count.
+
 A free, closed-source Android camera for people who hate overprocessed pictures.
 
 **[Download Test Build 2](https://github.com/focalcam/Focal-Testers/releases/tag/test-2)** · [Report a problem](https://github.com/focalcam/Focal-Testers/issues/new)
