@@ -2,14 +2,14 @@
 
 A free, closed-source Android camera for people who hate overprocessed pictures.
 
-**[Download Test Build 1](https://github.com/focalcam/Focal-Testers/releases/tag/test-1)** · [Report a problem](https://github.com/focalcam/Focal-Testers/issues/new)
+**[Download Test Build 2](https://github.com/focalcam/Focal-Testers/releases/tag/test-2)** · [Report a problem](https://github.com/focalcam/Focal-Testers/issues/new)
 
 | Download | Choose this for |
 | --- | --- |
-| [FocalCam Standard](https://github.com/focalcam/Focal-Testers/releases/download/test-1/FocalCam-Test-1.apk) | Most Android phones. Start here. |
-| [FocalCam OxygenOS](https://github.com/focalcam/Focal-Testers/releases/download/test-1/FocalCam-OxygenOS-Test-1.apk) | An optional OnePlus experiment for missing lenses. Installs separately and may conflict with other apps using the same package. |
+| [FocalCam Standard](https://github.com/focalcam/Focal-Testers/releases/download/test-2/FocalCam-Test-2.apk) | Most Android phones. Start here. |
+| [FocalCam OxygenOS](https://github.com/focalcam/Focal-Testers/releases/download/test-2/FocalCam-OxygenOS-Test-2.apk) | An optional OnePlus experiment for missing lenses. Installs separately and may conflict with other apps using the same package. |
 
-Android 10 or later, ARM64. Both versions are experimental. Back up important photos before testing. This repository distributes binaries and collects feedback. The source code is private.
+Android 10 or later, ARM64. Both versions are experimental. Back up important photos before testing. This repository distributes binaries and collects feedback. The camera interface is an original kiwilabs design. The app is closed source. Third-party components retain their own licences, listed in [Third-party notices](THIRD_PARTY_NOTICES.md) and Settings → About.
 
 <img src="screenshots/square.png" width="30%" alt="Camera and ratio selector"> <img src="screenshots/filmstrip.png" width="30%" alt="Looks"> <img src="screenshots/guides.png" width="30%" alt="Composition guides">
 
@@ -18,7 +18,7 @@ Android 10 or later, ARM64. Both versions are experimental. Back up important ph
 ## Try the camera
 
 - Tap the focal length to switch lenses. Camera access depends on your phone and firmware.
-- Tap the bottom ratio to open the looping selector. Swipe to change framing.
+- Hold the ratio pill to expand it, slide through multiple ratios and lift to select. Double-tap to reset to 3:4.
 - Pick a control and slide across the shutter to adjust it. Tap the shutter to shoot.
 - Explore manual exposure, focus, white balance, composition guides, decorative frames and custom .fcl looks. RAW availability varies by sensor. DNG originals stay unfiltered.
 
